@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Princess ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        *{box-sizing:border-box}
+        body{
+            margin:0;
+            font-family:'Cormorant Garamond',serif;
+            background:linear-gradient(to bottom,#ffd6eb,#fff0f6);
+            text-align:center;
+            color:#4a1f2d;
+            overflow-x:hidden;
+            position:relative;
+        }
+
+        section{
+            display:none;
+            padding:40px 20px;
+            max-width:1000px;
+            margin:auto;
+            position:relative;
+        }
+
+        .active{display:block}
+
+        h1{color:#99004d;margin-bottom:15px}
+
+        button{
+            padding:12px 24px;
+            margin:10px;
+            border:none;
+            border-radius:8px;
+            background:#b30059;
+            color:white;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        input{
+            padding:10px;
+            border-radius:6px;
+            border:1px solid #ccc;
+            width:70%;
+            max-width:300px;
+        }
+
+        .timerBox{
+            margin:20px auto;
+            padding:15px 25px;
+            background:#fff3b0;
+            border-radius:15px;
+            display:inline-block;
+            font-size:20px;
+            color:#99004d;
+            font-weight:600;
+        }
+
+        .giftBox{
+            background:#fce4ec;
+            padding:30px;
+            margin:15px auto;
+            width:280px;
+            border-radius:15px;
+            cursor:pointer;
+        }
+
+        .letter{
+            text-align:left;
+            background:#f4e6c8;
+            padding:30px;
+            border-radius:15px;
+            line-height:1.8;
+            margin-top:20px;
+            font-size:18px;
+        }
+
+        .song{
+            text-align:left;
+            font-size:18px;
+            margin-top:20px;
+        }
+
+        .highlight{
+            background:#fff3b0;
+            padding:8px;
+            margin:6px 0;
+            display:block;
+            border-radius:6px;
+        }
+
+        .rosePage{
+            position:relative;
+            margin-top:20px;
+        }
+
+        .verse{
+            background:#f4e6c8;
+            padding:15px;
+            border-radius:10px;
+            margin:10px;
+            display:inline-block;
+        }
+
+        .heart{
+            position:fixed;
+            color:#ff4d88;
+            animation:float 6s linear infinite;
+            font-size:20px;
+        }
+
+        @keyframes float{
+            0%{transform:translateY(100vh);opacity:1}
+            100%{transform:translateY(-10vh);opacity:0}
+        }
+
+        .balloon{
+            position:absolute;
+            width:40px;
+            height:55px;
+            background:#ff4d88;
+            border-radius:50%;
+            bottom:-80px;
+            animation:rise 8s linear infinite;
+        }
+
+        @keyframes rise{
+            0%{bottom:-80px}
+            100%{bottom:100%}
+        }
+
+        @media(max-width:600px){
+            .giftBox{width:90%}
+            .letter{font-size:16px}
+            .timerBox{font-size:18px;padding:10px 20px}
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PIN PAGE -->
+    <section id="pinPage" class="active">
+        <h1>Hey Princess ❤️🫂</h1>
+        <p>Enter the secret pin</p>
+        <input type="password" id="pin">
+        <br>
+        <button onclick="checkPin()">Enter</button>
+    </section>
+
+    <!-- Valentine Question PAGE -->
+    <section id="questionPage">
+        <h1>Will you be my Valentine?</h1>
+        <p>❤️🫂</p>
+        <br>
+        <button onclick="yesClick()">Yes Of Course</button>
+        <button onclick="noClick()">No Thank You</button>
+        <div id="yesMsg"></div>
+    </section>
+
+    <!-- Gift Access PAGE -->
+    <section id="giftAccessPage">
+        <h1>My Gifts</h1>
+        <div class="timerBox" id="countdown"></div>
+        <p>These gifts open on 14 Feb 2026 baby</p>
+        <input type="password" id="specialPass" placeholder="Special password">
+        <br>
+        <button onclick="unlock()">Unlock</button>
+
+        <div id="giftList" style="display:none">
+            <div class="giftBox" onclick="openGift(1)">Gift 1</div>
+            <div class="giftBox" onclick="openGift(2)">Gift 2</div>
+            <div class="giftBox" onclick="openGift(3)">Gift 3</div>
+        </div>
+    </section>
+
+    <!-- Gift 1 Words From My Heart -->
+    <section id="gift1">
+        <button onclick="back()">Back</button>
+        <h1>Words From My Heart</h1>
+        <div class="letter">
+            My Dearest Nolthando Ndahafa Orr,<br><br>
+            I have searched for the right words, yet none seem enough for what I feel for you. Still, I will try.<br><br>
+            You came into my life quietly, yet you changed it completely. With you, even simple days feel meaningful. When I think of you, my heart feels steady and full. You have a gentle way of seeing beauty in small things, and being near you makes everything feel lighter.<br><br>
+            I treasure the quiet moments with you as much as the loud ones. I treasure the laughter, the deep talks, even the imperfect days, because with you they hold meaning. You make me feel understood without effort. Your smile alone has the power to soften my hardest days. In those small moments, I realize how blessed I am to love you and to call you mine.<br><br>
+            I know I once caused you pain. I regret it deeply. It was a mistake I will never repeat. Letting you go is not a path I will walk again. As Scripture says in Mark 10:9, “Therefore what God has joined together, let no one separate.” I hold onto those words with conviction.<br><br>
+            For you, I will write long paragraphs without hesitation.<br>
+            For you, I will listen to every detail about your day.<br>
+            For you, I will reassure you when doubt tries to speak.<br>
+            For you, I will honor you openly and proudly.<br>
+            For you, I will bring flowers with intention.<br>
+            For you, I will welcome you into my family with joy.<br>
+            For you, I will show my love without fear before others.<br><br>
+            Philippians 1:3 says, “Every time I think of you, I give thanks to my God.” That is how I think of you. With gratitude. With sincerity.<br><br>
+            We will not always agree. We will have moments of frustration. We will be human. Yet my love will not fade in anger. I will stand for you. I will stand with you. I will choose you daily. As 1 Corinthians 13:7 reminds us, love “bears all things, believes all things, hopes all things, endures all things.” That is the kind of love I promise to give you.<br><br>
+            I loved you yesterday.<br>
+            I love you today.<br>
+            I will love you even more tomorrow.<br><br>
+            May our love grow stronger under God’s grace, steady and enduring.<br><br>
+            Forever yours.
+        </div>
+        <button onclick="openGift(2)">Next Gift</button>
+    </section>
+
+    <!-- Gift 2 Song -->
+    <section id="gift2">
+        <button onclick="back()">Back</button>
+        <h1>Our Song</h1>
+        <div class="song">
+            <p>This song reminds me of you</p>
+            <a href="https://youtu.be/q4GJVOMjCC4?si=vEqj1LNjsz13SO41" target="_blank">Click here to listen</a>
+            <span class="highlight">Love you like a brother</span>
+            <span class="highlight">Treat you like a friend</span>
+            <span class="highlight">Respect you like a lover</span>
+            <span class="highlight">Even when the sky comes falling</span>
+            <span class="highlight">Even when the sun don't shine</span>
+            <span class="highlight">I got faith in you and I</span>
+            <span class="highlight">Even when it's do or die</span>
+            <span class="highlight">We could do it baby simple and plain</span>
+            <span class="highlight">Cause this love is a sure thing</span>
+            <span class="highlight">Saint I'm a sinner prize I'm a winner</span>
+            <span class="highlight">And it's you what did I do to deserve that</span>
+            <span class="highlight">This love between you and I is simple as pie baby</span>
+            <span class="highlight">Yeah it's such a sure thing</span>
+        </div>
+        <button onclick="openGift(3)">Next Gift</button>
+    </section>
+
+    <!-- Gift 3 Rose Bouquet -->
+    <section id="gift3" class="rosePage">
+        <button onclick="back()">Back</button>
+        <h1>Rose Bouquet</h1>
+        <div class="verse">1 John 4:16 God is love Whoever lives in love lives in God</div>
+        <div class="verse">Psalm 100:5 For the Lord is good and His love endures forever</div>
+        <div class="verse">Hebrews 13:5 Never will I leave you Never will I forsake you</div>
+
+        <svg width="400" height="450">
+            <defs>
+                <radialGradient id="roseGrad">
+                    <stop offset="0%" stop-color="#ff4d6d"/>
+                    <stop offset="100%" stop-color="#800020"/>
+                </radialGradient>
+            </defs>
+
+            <circle cx="200" cy="150" r="60" fill="url(#roseGrad)"/>
+            <circle cx="140" cy="210" r="60" fill="url(#roseGrad)"/>
+            <circle cx="260" cy="210" r="60" fill="url(#roseGrad)"/>
+            <circle cx="170" cy="260" r="60" fill="url(#roseGrad)"/>
+            <circle cx="230" cy="260" r="60" fill="url(#roseGrad)"/>
+            <rect x="180" y="300" width="40" height="120" fill="#006400"/>
+        </svg>
+
+        <div class="balloon" style="left:10%"></div>
+        <div class="balloon" style="left:70%"></div>
+    </section>
+
+    <script>
+        const unlockDate = new Date("February 14, 2026 00:00:00").getTime();
+        let unlocked = false;
+
+        function show(id){
+            document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+            document.getElementById(id).classList.add("active");
+        }
+
+        function checkPin(){
+            if(document.getElementById("pin").value==="JuniorlovesNdahafa"){
+                show("questionPage");
+            }else{alert("Wrong pin")}
+        }
+
+        function yesClick(){
+            document.getElementById("yesMsg").innerHTML="<h2>Yay someone said yes I made all these for you ❤️</h2>";
+            show("giftAccessPage");
+        }
+
+        function noClick(){alert("There has been a mistake You meant to click Yes Of Course")}
+
+        function unlock(){
+            if(document.getElementById("specialPass").value==="Iloveyou" || new Date().getTime()>=unlockDate){
+                unlocked=true;
+                document.getElementById("giftList").style.display="block";
+            }else{alert("Not yet baby")}
+        }
+
+        function openGift(n){
+            if(!unlocked && new Date().getTime()<unlockDate){alert("Locked")}
+            else{show("gift"+n)}
+        }
+
+        function back(){show("giftAccessPage")}
+
+        function countdown(){
+            const now=new Date().getTime();
+            const distance=unlockDate-now;
+            if(distance>0){
+                const d=Math.floor(distance/(1000*60*60*24));
+                const h=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+                const m=Math.floor((distance%(1000*60*60))/(1000*60));
+                const s=Math.floor((distance%(1000*60))/1000);
+                document.getElementById("countdown").innerHTML=d+"d "+h+"h "+m+"m "+s+"s";
+            }else{
+                document.getElementById("countdown").innerHTML="It is 14 Feb 2026 baby";
+            }
+        }
+        setInterval(countdown,1000);
+
+        setInterval(()=>{
+            let heart=document.createElement("div");
+            heart.className="heart";
+            heart.innerHTML="❤️";
+            heart.style.left=Math.random()*100+"vw";
+            heart.style.fontSize=(18+Math.random()*20)+"px";
+            document.body.appendChild(heart);
+            setTimeout(()=>heart.remove(),6000);
+        },500);
+    </script>
+
+</body>
+</html>
